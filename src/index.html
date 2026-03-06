@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Koushik GitHub Repository</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffffff, #2a5298);
+            color: white;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .container {
+            background: rgba(0,0,0,0.5);
+            padding: 30px;
+            border-radius: 15px;
+            width: 500px;
+            margin: auto;
+            box-shadow: 0px 0px 15px black;
+        }
+
+        h1 {
+            color: #00ffd5;
+        }
+
+        #time {
+            font-size: 24px;
+            margin-top: 20px;
+            color: yellow;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Welcome to Koushik's GitHub Repositories</h1>
+
+    <h2>Welcome Message</h2>
+    <p>Hello! This web page is deployed using Docker.</p>
+
+    <h2>Student Roll Number</h2>
+    <strong><p id="roll">Roll No: 23PA1A05H7</p></strong>
+
+    <strong><p id="roll">Roll No: 23PA1A05I0</p></strong>
+    <h2>Current Date & Time</h2>
+    <p id="time"></p>
+
+</div>
+
+<script>
+
+function updateTime()
+{
+    var now = new Date();
+
+    var date = now.toLocaleDateString();
+
+    var time = now.toLocaleTimeString();
+
+    document.getElementById("time").innerHTML =
+        date + " " + time;
+}
+
+setInterval(updateTime, 1000);
+
+updateTime();
+
+</script>
+
+</body>
+</html>
